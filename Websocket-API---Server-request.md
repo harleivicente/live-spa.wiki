@@ -23,9 +23,9 @@ Server will reply to requests using the 'client.response' api. The following sec
 
 ### params
 * userId: text
-* displayName: text(Optional)
-* email: email(Optional)
-* password: text(Optional)
+* displayName: text (Optional)
+* email: email (Optional)
+* password: text (Optional)
 
 
 ## user.remove
