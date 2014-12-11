@@ -1,0 +1,194 @@
+# Server expected paramaters
+* type: string
+* id: int
+* params: object
+
+Server will reply to requests using the 'client.response' api. The following section will list the functions by type. Also, it will list expected 'params', possible replies and error types. Every function will emit the error 'generic' when an error that is not listed occurs.
+
+## user.signup
+Create new account
+### params
+* displayName: text
+* email: email
+* username: text
+* password: text
+
+### error types
+* username - username already in use
+* email - email already in use
+
+
+## user.edit
+Edit the settings of a account
+### params
+* userId: text
+* displayName: text
+* email: email
+* password: text
+
+## user.remove
+Remove an account. Data related to user will be removed.
+### params
+* userId: text
+
+## user.removeAll
+Remove all users that are not root users
+
+## user.login
+### params
+* username: text
+* password: text
+
+### reply
+* user: USER - logged user
+
+### error types
+cred* entials
+
+## user.logout
+Logs user out.
+
+## user.list
+Requests list of all users. Restricted to root users. 
+
+### reply
+* users: [USER]
+
+
+## collection.create
+Create new collection, owned by logged user.
+
+### params
+* title: text
+* description: text
+* privacy: text - [‘private’, ‘public’]
+* coverFileUrl: text
+
+### reply 
+* collection: COLLECTION
+
+
+## collection.edit
+Edits a collection
+
+### params
+* collectionId: text
+* title: text(Optional)
+* description: text(Optional)
+* privacy: text(Optional)
+* coverFileUrl: text(Optional)
+
+### reply
+* collection: COLLECTION
+
+## collection.remove 
+Removes a collection
+
+### params
+* collectionId: text
+
+## collection.removeAll
+Removes all collections on the site
+
+
+## collection
+	Requests details of one collection
+
+### params
+* collectionId
+* reply
+* collection: COLLECTION
+
+### error types
+* private
+
+
+## collection.list 
+Lists all collection of the application. Must be root user
+
+### reply
+* collections: [COLLECTION]
+
+
+## collection.list.public
+
+### params
+* limit: number
+* offset: number
+* orderBy: text - [ ‘recent’, ‘score’, ‘title’, null]
+* reverseOrder: boolean
+
+### reply
+* collections: [COLLECTION]
+
+
+## collection.list.mine
+
+### params
+* limit: number
+* offset: number
+* orderBy: text - [‘recent’, ‘score’, ‘title’, null]
+* reverseOrder: boolean
+
+### reply
+* collections: [COLLECTION]
+
+
+## image
+Requests details of one image
+
+### params
+* imageId: text
+
+### reply
+* image: IMAGE
+
+### error types
+* private
+
+
+## image.create
+* collectionId:text
+* title: text
+* fileUrl: text
+
+### reply
+* image: IMAGE
+
+
+## image.edit
+* collectionId: text
+* title: text (Optional)
+* fileUrl: text (Optional)
+
+### reply:
+* image: IMAGE
+
+
+## Image.remove
+
+### params
+* imageId: text
+
+
+## image.score 
+
+### params
+* imageId: id
+* score: int
+
+### reply
+* image: IMAGE
+
+
+## image.list.collection
+
+### params
+* collectionId: text
+* limit: number
+* offset: number
+* orderBy: text - [‘recent’, ‘score’, ‘title’, null]
+* reverseOrder: boolean
+
+### reply
+* collections: [COLLECTION]
