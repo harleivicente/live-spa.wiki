@@ -1,14 +1,13 @@
-## Server expected paramaters
+Server will reply to requests using the 'client.response' api. The following section will list the functions by type. Also, it will list expected 'params', possible replies and error types. Every function will emit the error 'generic' when an error that is not listed occurs. Server expects:
 * type: string
 * id: int
 * params: object
 
-Server will reply to requests using the 'client.response' api. The following section will list the functions by type. Also, it will list expected 'params', possible replies and error types. Every function will emit the error 'generic' when an error that is not listed occurs.
-
-# API
+---
 
 ## user.signup
-Create new account
+    Create new account
+
 ### params
 * displayName: text
 * email: email
@@ -21,22 +20,28 @@ Create new account
 
 
 ## user.edit
-Edit the settings of a account
+    Edit the settings of a account
+
 ### params
 * userId: text
 * displayName: text
 * email: email
 * password: text
 
+
 ## user.remove
-Remove an account. Data related to user will be removed.
+    Remove an account. Data related to user will be removed.
+
 ### params
 * userId: text
 
+
 ## user.removeAll
-Remove all users that are not root users
+    Remove all users that are not root users
+
 
 ## user.login
+
 ### params
 * username: text
 * password: text
@@ -45,20 +50,22 @@ Remove all users that are not root users
 * user: USER - logged user
 
 ### error types
-cred* entials
+*credentials
+
 
 ## user.logout
-Logs user out.
+    Logs user out.
+
 
 ## user.list
-Requests list of all users. Restricted to root users. 
+    Requests list of all users. Restricted to root users. 
 
 ### reply
 * users: [USER]
 
 
 ## collection.create
-Create new collection, owned by logged user.
+    Create new collection, owned by logged user.
 
 ### params
 * title: text
@@ -71,7 +78,7 @@ Create new collection, owned by logged user.
 
 
 ## collection.edit
-Edits a collection
+    Edits a collection
 
 ### params
 * collectionId: text
@@ -83,18 +90,20 @@ Edits a collection
 ### reply
 * collection: COLLECTION
 
+
 ## collection.remove 
-Removes a collection
+    Removes a collection
 
 ### params
 * collectionId: text
 
+
 ## collection.removeAll
-Removes all collections on the site
+    Removes all collections on the site
 
 
 ## collection
-	Requests details of one collection
+    Requests details of one collection
 
 ### params
 * collectionId
@@ -106,7 +115,7 @@ Removes all collections on the site
 
 
 ## collection.list 
-Lists all collection of the application. Must be root user
+    Lists all collection of the application. Must be root user
 
 ### reply
 * collections: [COLLECTION]
@@ -137,7 +146,7 @@ Lists all collection of the application. Must be root user
 
 
 ## image
-Requests details of one image
+    Requests details of one image
 
 ### params
 * imageId: text
@@ -150,6 +159,8 @@ Requests details of one image
 
 
 ## image.create
+
+### params
 * collectionId:text
 * title: text
 * fileUrl: text
@@ -159,6 +170,8 @@ Requests details of one image
 
 
 ## image.edit
+
+###params
 * collectionId: text
 * title: text (Optional)
 * fileUrl: text (Optional)
