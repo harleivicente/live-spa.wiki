@@ -19,7 +19,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 
 
 ## user.edit
-    Edit the settings of a account
+    Edit the settings of an account
 
 ### params
 * userId: text
