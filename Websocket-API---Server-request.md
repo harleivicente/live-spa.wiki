@@ -1,9 +1,11 @@
-# Server expected paramaters
+## Server expected paramaters
 * type: string
 * id: int
 * params: object
 
 Server will reply to requests using the 'client.response' api. The following section will list the functions by type. Also, it will list expected 'params', possible replies and error types. Every function will emit the error 'generic' when an error that is not listed occurs.
+
+# API
 
 ## user.signup
 Create new account
