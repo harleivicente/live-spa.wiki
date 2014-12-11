@@ -3,7 +3,6 @@ Server will reply to requests using the 'client.response' api. The following sec
 * id: int
 * params: object
 
----
 
 ## user.signup
     Create new account
