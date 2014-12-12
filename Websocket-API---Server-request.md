@@ -21,6 +21,9 @@ Server will reply to requests using the 'client.response' api. The following sec
 ## user.edit
     Edit the settings of an account
 
+### permission
+    Logged as root user OR logged as user being edited
+
 ### params
 * userId: text
 * displayName: text (Optional)
