@@ -27,6 +27,9 @@ Server will reply to requests using the 'client.response' api. The following sec
 * email: email (Optional)
 * password: text (Optional)
 
+### reply
+* user: USER
+
 
 ## user.remove
     Remove an account. Data related to user will be removed.
