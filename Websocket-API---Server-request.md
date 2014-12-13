@@ -35,7 +35,10 @@ Server will reply to requests using the 'client.response' api. The following sec
 
 
 ## user.remove
-    Remove an account. Data related to user will be removed.
+    Log user out. Remove user account. Data related to user will be removed.
+
+### permission
+    Logged as user being removed or root user.
 
 ### params
 * userId: text
