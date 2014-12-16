@@ -1,4 +1,7 @@
-Server will keep several details about the state of each client. The server will organize groups in groups. What they do and their name follows:
+Server will keep a structure so to allow mapping between a user(id) and a client(socket).
+           {user_id: socket, ...}
+
+Also, server will keep several details about the state of each client. The server will organize connected clients in groups. What they do and their name follows:
 
 ## clients
     All connected clients.
