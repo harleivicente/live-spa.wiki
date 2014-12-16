@@ -1,5 +1,8 @@
 Server will keep several details about the state of each client. The server will organize groups in groups. What they do and their name follows:
 
+## clients
+    All connected clients.
+
 ## admin:collections
     All clients logged as root and viewing listing of all collections.
 
