@@ -13,6 +13,9 @@ Server will reply to requests using the 'client.response' api. The following sec
 * username: text
 * password: text
 
+### reply
+* user: USER
+
 ### error types
 * username - username already in use
 * email - email already in use
