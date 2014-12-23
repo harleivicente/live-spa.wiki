@@ -109,16 +109,13 @@ Server will reply to requests using the 'client.response' api. The following sec
 * collectionId: text
 
 
-## collection.removeAll
-    Removes all collections on the site
-
-
 ## collection
     Requests details of one collection
 
 ### params
 * collectionId
-* reply
+
+### reply
 * collection: COLLECTION
 
 ### error types
