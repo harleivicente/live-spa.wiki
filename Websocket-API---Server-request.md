@@ -65,6 +65,9 @@ Server will reply to requests using the 'client.response' api. The following sec
 
 
 ## user.logout
+
+
+## user.logout
     Logs user out.
 
 
