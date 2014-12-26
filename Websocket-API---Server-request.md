@@ -64,7 +64,11 @@ Server will reply to requests using the 'client.response' api. The following sec
 *credentials
 
 
-## user.logout
+## user.isLogged
+    Checks if user is logged into the system.
+
+### reply
+* logged: BOOLEAN - if user is logged into system or not
 
 
 ## user.logout
