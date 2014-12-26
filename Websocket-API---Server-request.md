@@ -61,7 +61,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 * user: USER - logged user
 
 ### error types
-*credentials
+* credentials
 
 
 ## user.isLogged
