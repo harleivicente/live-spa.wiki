@@ -82,7 +82,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 * title: text
 * description: text
 * privacy: text - [‘private’, ‘public’]
-* coverFileUrl: text
+* cover_file_url: text
 
 ### reply 
 * collection: COLLECTION
@@ -96,7 +96,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 * title: text(Optional)
 * description: text(Optional)
 * privacy: text(Optional)
-* coverFileUrl: text(Optional)
+* cover_file_url: text(Optional)
 
 ### reply
 * collection: COLLECTION
