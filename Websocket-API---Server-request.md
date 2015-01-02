@@ -4,7 +4,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 * params: object
 
 
-## user.signup
+## user.signup [OK]
     Create new account
 
 ### params
@@ -21,7 +21,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 * email - email already in use
 
 
-## user.edit
+## user.edit [OK]
     Edit the settings of an account
 
 ### permission
@@ -37,7 +37,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 * user: USER
 
 
-## user.remove
+## user.remove [OK]
     Log user out. Remove user account. Data related to user will be removed.
 
 ### permission
@@ -51,7 +51,7 @@ Server will reply to requests using the 'client.response' api. The following sec
     Remove all users that are not root users
 
 
-## user.login
+## user.login [OK]
 
 ### params
 * username: text
@@ -64,25 +64,25 @@ Server will reply to requests using the 'client.response' api. The following sec
 * credentials
 
 
-## user.isLogged
+## user.isLogged [OK]
     Checks if user is logged into the system.
 
 ### reply
 * logged: BOOLEAN - if user is logged into system or not
 
 
-## user.logout
+## user.logout [OK]
     Logs user out.
 
 
-## user.list
+## user.list [OK]
     Requests list of all users. Restricted to root users. 
 
 ### reply
 * users: [USER]
 
 
-## collection.create
+## collection.create [OK]
     Create new collection, owned by logged user.
 
 ### params
@@ -95,7 +95,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 * collection: COLLECTION
 
 
-## collection.edit
+## collection.edit [OK]
     Edits a collection
 
 ### params
@@ -116,7 +116,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 * collectionId: text
 
 
-## collection
+## collection [OK]
     Requests details of one collection
 
 ### params
@@ -131,6 +131,12 @@ Server will reply to requests using the 'client.response' api. The following sec
 
 ## collection.list 
     Lists all collection of the application. Must be root user
+
+### params
+* limit: number
+* offset: number
+* orderBy: text - [‘recent’, ‘score’, ‘title’, null]
+* reverseOrder: boolean
 
 ### reply
 * collections: [COLLECTION]
@@ -160,7 +166,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 * collections: [COLLECTION]
 
 
-## image
+## image [OK]
     Requests details of one image
 
 ### params
@@ -173,7 +179,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 * private
 
 
-## image.create
+## image.create [OK]
 
 ### params
 * collectionId:text
@@ -184,7 +190,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 * image: IMAGE
 
 
-## image.edit
+## image.edit [OK]
 
 ###params
 * collectionId: text
@@ -201,7 +207,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 * imageId: text
 
 
-## image.score 
+## image.score [OK]
 
 ### params
 * imageId: id
@@ -211,7 +217,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 * image: IMAGE
 
 
-## image.list.collection
+## image.list.collection [OK]
 
 ### params
 * collectionId: text
