@@ -109,7 +109,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 * collection: COLLECTION
 
 
-## collection.remove 
+## collection.remove [OK]
     Removes a collection
 
 ### params
@@ -201,7 +201,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 * image: IMAGE
 
 
-## Image.remove
+## Image.remove [OK]
 
 ### params
 * imageId: text
