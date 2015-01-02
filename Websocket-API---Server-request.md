@@ -37,7 +37,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 * user: USER
 
 
-## user.remove
+## user.remove [OK]
     Log user out. Remove user account. Data related to user will be removed.
 
 ### permission
