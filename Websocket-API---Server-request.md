@@ -129,7 +129,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 * private
 
 
-## collection.list 
+## collection.list [OK]
     Lists all collection of the application. Must be root user
 
 ### params
@@ -142,7 +142,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 * collections: [COLLECTION]
 
 
-## collection.list.public
+## collection.list.public [OK]
 
 ### params
 * limit: number
@@ -154,7 +154,7 @@ Server will reply to requests using the 'client.response' api. The following sec
 * collections: [COLLECTION]
 
 
-## collection.list.mine
+## collection.list.mine [OK]
 
 ### params
 * limit: number
