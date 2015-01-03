@@ -21,7 +21,6 @@ Client expect the following format:
 ### Data 
 * collection_id: string
 * author_id: string
-* action: text - [edit, add, remove, update]
   
 
 ## image
@@ -33,9 +32,7 @@ Client expect the following format:
 ### Data
 * image_id: string
 * author_id: string
-* action: text - [edit, add, remove, update]
-
-
+ 
 ## user 
     User has been created/edited/removed
 
@@ -46,7 +43,6 @@ Client expect the following format:
 ### Data
 * user_id: string
 * author_id: string
-* action: text - [edit, add, remove]
 
 
 ## user.logout
