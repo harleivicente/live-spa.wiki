@@ -19,8 +19,8 @@ Client expect the following format:
 * User is owner & location: “collections:mine”
 
 ### Data 
-* collection: COLLECTION
-* author: USER
+* collection_id: string
+* author_id: string
 * action: text - [edit, add, remove, update]
   
 
@@ -31,8 +31,8 @@ Client expect the following format:
 * location: “collection:[id]”
 
 ### Data
-* image: IMAGE
-* author: USER
+* image_id: string
+* author_id: string
 * action: text - [edit, add, remove, update]
 
 
@@ -44,8 +44,8 @@ Client expect the following format:
 * Logged as the very user
 
 ### Data
-* user: USER
-* author: AUTHOR
+* user_id: string
+* author_id: string
 * action: text - [edit, add, remove]
 
 
@@ -56,4 +56,4 @@ Client expect the following format:
 * Logged as user
 
 ### Data
-* userId: text
+* user_id: text
