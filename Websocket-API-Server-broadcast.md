@@ -15,7 +15,7 @@ Client expect the following format:
 ### Conditions for broadcast
 * location “admin”
 * location “collections:public”
-* location: “collection:<id>”
+* location: “collection:[id]”
 * User is owner & location: “collections:mine”
 
 ### Data 
@@ -28,7 +28,7 @@ Client expect the following format:
     Image is created/edited/removed/updated.
 
 ### Conditions for broadcast
-* location: “collection:<id>”
+* location: “collection:[id]”
 
 ### Data
 * image: IMAGE
