@@ -3,11 +3,11 @@ Client expect the following format:
 * type: string
 * data: object
 
-**Defining some actions: **
+**Defining some actions**
 * Edit - An entity had at least one attribute changed by user. Entity had zero or more attribute defined by server action.
 * Update - Entity had one or more attributes changed by server. Entity had no attributes changed by user.
 
-Broadcast types
+**Broadcast types**
 
 ## collection
     A collection is created/edited/removed/updated.
