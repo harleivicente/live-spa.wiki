@@ -6,7 +6,7 @@ The server will organize connected clients in groups. What they do and their nam
     All connected clients.
 
 ## admin
-    All clients that have with root user logged.
+    All clients that in an admin area.
 
 ## collection:[id]
    All clients that are viewing a collection home/images with id of [id].
