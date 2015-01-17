@@ -2,9 +2,6 @@ Server must know what socket every logged user is using. And for a given socket,
 
 The server will organize connected clients in groups. What they do and their name follows:
 
-## clients
-    All connected clients.
-
 ## admin
     All clients that in an admin area.
 
