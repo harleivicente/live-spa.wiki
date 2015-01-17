@@ -4,7 +4,7 @@ Format:
 
 The types and expected params are:
 
-## location
+## location [OK]
     Indicates location of client
 
 ### params
