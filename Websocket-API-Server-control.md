@@ -8,4 +8,4 @@ The types and expected params are:
     Indicates location of client
 
 ### params
-* code: text - collections:mine, collections:public, admin, collection:<id>
+* code: text - collections:mine, collections:public, admin, collection:[id]
